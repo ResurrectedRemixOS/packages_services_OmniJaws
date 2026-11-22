@@ -39,10 +39,6 @@ android_app {
     "androidx.lifecycle_lifecycle-viewmodel-compose",
   ],
 
-  optimize: {
-    enabled: false,
-  },
-
   required: [
     "default_permissions_org.omnirom.omnijaws",
   ],
