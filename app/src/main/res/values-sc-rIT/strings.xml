@@ -31,4 +31,7 @@
     <string name="omnijaws_weather_25">Fria</string>
     <string name="omnijaws_weather_26">Nues</string>
     <string name="omnijaws_weather_3200">No a disponimentu</string>
+    <string name="omnijaws_visibility_level_poor">Pòbera</string>
+    <string name="omnijaws_weather_33">Discreta</string>
+    <string name="omnijaws_weather_34">Discreta</string>
 </resources>

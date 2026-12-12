@@ -146,4 +146,5 @@
     <string name="omnijaws_trans_full">Transparent</string>
     <string name="omnijaws_trans_solid">Solid</string>
     <string name="omnijaws_weather_31">Golește</string>
+    <string name="omnijaws_api_links_note"><![CDATA[Obține chei API: <a href="https://pirate-weather.apiable.io/products/weather-data/plans">Pirate Weather</a> | <a href="https://openweathermap.org/price">OpenWeatherMap</a>]]></string>
 </resources>

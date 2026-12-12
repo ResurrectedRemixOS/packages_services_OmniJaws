@@ -31,4 +31,7 @@
     <string name="omnijaws_weather_25">سوغۇق</string>
     <string name="omnijaws_weather_26">بۇلۇتلۇق</string>
     <string name="omnijaws_weather_3200">ئىشلەتكىلى بولمايدۇ</string>
+    <string name="omnijaws_visibility_level_poor">ناچار</string>
+    <string name="omnijaws_weather_33">ياخشىراق</string>
+    <string name="omnijaws_weather_34">ياخشىراق</string>
 </resources>
